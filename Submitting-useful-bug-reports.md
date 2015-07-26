@@ -52,5 +52,5 @@ First, thank you many times over for taking the time to file a bug. For the repo
     cd tmpScreens
     # perform as many screenshots as you need to string together the animated gif:
     RIGHTNOW=$(date +%F-%H-%M-%S-%N) bash -c 'adb shell screencap -p | perl -pe "s/\x0D\x0A/\x0A/g" > adb-screenshot-$RIGHTNOW.png'
-    convert -delay 10 -loop 0 *.png anim.gif
+    convert -delay 70 -loop 0 *.png anim.gif
     ```
