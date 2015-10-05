@@ -8,6 +8,6 @@ _see also [General Questions](http://support.whispersystems.org/customer/portal/
 Community contributed material:
 
 * [[Publicity material]]
-* [[How to build TextSecure from the sources]] - for newbies and experts
+* [[How to build Signal from the sources]] - for newbies and experts
 * [[Translation workflow]] - how message keys and translations are handled
-* [[Backup and restore TextSecure messages]]
+* [[Backup and restore Signal messages]]
