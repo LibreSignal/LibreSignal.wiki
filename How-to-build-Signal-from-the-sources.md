@@ -7,7 +7,7 @@ _The following information concentrates on compiling on **LINUX** or **OS X** ma
 * "Android Support Repository" - this need to be installed via the Android SDK manager
 * "Java Development Kit (JDK)" compiler for example openjdk-devel - JRE alone is not enough. At least version 7 of Java is required.
 
-### Build TextSecure (for experts who have all the prerequisites)
+### Build Signal (for experts who have all the prerequisites)
 ```
 # assuming your working directory is /work
 cd /work
@@ -22,7 +22,7 @@ cd TextSecure
 ```
 
 
-### Build TextSecure (detailed, for newbies)
+### Build Signal (detailed, for newbies)
 ```
 # assuming the project working directory is /work
 cd /work
