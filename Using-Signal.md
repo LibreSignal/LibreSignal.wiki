@@ -20,7 +20,7 @@ Once you verify that the recipient's identity is correct, this information is sa
 
 ## Backing Up Messages
 
-Encrypted backup is not supported at the moment. But you can check out [Backup and restore Signal messages](https://github.com/WhisperSystems/TextSecure/wiki/Backup-and-restore-TextSecure-messages) to try another way to transfer the encrypted data.
+Encrypted backup is not supported at the moment. But you can check out [Backup and restore Signal messages](https://github.com/WhisperSystems/TextSecure/wiki/Backup-and-restore-Signal-messages) to try another way to transfer the encrypted data.
 
 ## Lost Passwords
 
