@@ -10,7 +10,7 @@ Some time ago the encrypted backup was removed due to some problems (see [#1705]
 6. Push it to your new phone (adb push carbon /sdcard/carbon)
 7. Install Helium on your new phone and activate it (like 2 and 3)
 8. Click on the restore tab and restore Signal
-9. When this is finished open up Signal and you have to press "End secure session" in every conversation to get it working
+9. When this is finished open up Signal and you have to press "Reset secure session" in every conversation to get it working
 
 This is it. It's working fine for me until now. 
 What I've tested and what's working:
