@@ -3,7 +3,7 @@ _see also [General Questions](http://support.whispersystems.org/customer/portal/
 * [[Using Signal]]
 * [[ProtocolV2]]
 * [[Code Style Guidelines]]
-* [Submitting useful bug reports](https://github.com/WhisperSystems/TextSecure/wiki/Submitting-useful-bug-reports)
+* [[Submitting useful bug reports]]
 
 Community contributed material:
 
