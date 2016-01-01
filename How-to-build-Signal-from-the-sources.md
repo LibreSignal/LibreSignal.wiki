@@ -32,7 +32,7 @@ git clone https://github.com/WhisperSystems/Signal-Android.git Signal-Android
 # you would clone using the git protocol and your username
 # git clone git@github.com:Username/Signal-Android.git Signal-Android
 
-cd TextSecure
+cd Signal-Android
 
 # install Gradle (if is not installed yet) and then execute Gradle
 ./gradlew build
@@ -87,7 +87,7 @@ cd TextSecure
 
 cd build/outputs/apk
 keytool -genkey -v -keystore example.keystore -alias SomeAlias -keyalg RSA -keysize 4096
-jarsigner -verbose -keystore example.keystore TextSecure-release-unsigned.apk SomeAlias
+jarsigner -verbose -keystore example.keystore Signal-Android-release-unsigned.apk SomeAlias
 
 # You can now use 'Signal-Android-release-unsigned.apk' and/or rename it to what you like.
 # cleaning up
