@@ -1,4 +1,4 @@
-_See also https://github.com/WhisperSystems/TextSecure/blob/master/BUILDING.md_
+_See also https://github.com/WhisperSystems/Signal-Android/blob/master/BUILDING.md_
 
 _The following information concentrates on compiling on **LINUX** or **OS X** machines. If you can and want to contribute information how to compile on other platforms: you are welcome to add such infos._
 
@@ -11,12 +11,12 @@ _The following information concentrates on compiling on **LINUX** or **OS X** ma
 ```
 # assuming your working directory is /work
 cd /work
-git clone https://github.com/WhisperSystems/TextSecure.git TextSecure
-cd TextSecure
+git clone https://github.com/WhisperSystems/Signal-Android.git Signal-Android
+cd Signal-Android
 # execute Gradle
 ./gradlew build
 # If you see "BUILD SUCCESSFUL" then fetch and install your apk
-/work/TextSecure/build/outputs/apk/TextSecure-debug-unaligned.apk
+/work/Signal-Android/build/outputs/apk/Signal-Android-debug-unaligned.apk
 # cleaning up
 ./gradlew clean
 ```
@@ -26,11 +26,11 @@ cd TextSecure
 ```
 # assuming the project working directory is /work
 cd /work
-git clone https://github.com/WhisperSystems/TextSecure.git TextSecure
+git clone https://github.com/WhisperSystems/Signal-Android.git Signal-Android
 
 # as a developer
 # you would clone using the git protocol and your username
-# git clone git@github.com:Username/TextSecure.git TextSecure
+# git clone git@github.com:Username/Signal-Android.git Signal-Android
 
 cd TextSecure
 
@@ -45,7 +45,7 @@ cd TextSecure
 # ... then download and unzip the Android "ADT Bundle" or "SDK Tools only"
 # from http://developer.android.com/sdk/index.html
 #
-# ... create a file /work/TextSecure/local.properties which points to the sdk subdirectory
+# ... create a file /work/Signal-Android/local.properties which points to the sdk subdirectory
 # which you unzipped in the previous step
 # sdk.dir=<path-to-your>/sdk
 
@@ -78,8 +78,8 @@ cd TextSecure
 ./gradlew build
 
 # If you see "BUILD SUCCESSFUL" then locate your apks as
-/work/TextSecure/build/outputs/apk/TextSecure-debug-unaligned.apk and
-/work/TextSecure/build/outputs/apk/TextSecure-release-unsigned.apk
+/work/Signal-Android/build/outputs/apk/Signal-Android-debug-unaligned.apk and
+/work/Signal-Android/build/outputs/apk/Signal-Android-release-unsigned.apk
 
 # If you wish to install the release build, it needs to be signed: https://developer.android.com/tools/publishing/app-signing.html
 
@@ -89,7 +89,7 @@ cd build/outputs/apk
 keytool -genkey -v -keystore example.keystore -alias SomeAlias -keyalg RSA -keysize 4096
 jarsigner -verbose -keystore example.keystore TextSecure-release-unsigned.apk SomeAlias
 
-# You can now use 'TextSecure-release-unsigned.apk' and/or rename it to what you like.
+# You can now use 'Signal-Android-release-unsigned.apk' and/or rename it to what you like.
 # cleaning up
 ./gradlew clean
 ```
