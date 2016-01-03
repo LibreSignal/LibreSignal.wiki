@@ -1,6 +1,6 @@
 # How to backup and restore your Signal messages
 
-Some time ago the encrypted backup was removed due to some problems (see [#1705](https://github.com/WhisperSystems/TextSecure/issues/1705) for reference). But there are many people who need to backup their messages as they migrate to a new phone for example. Here's how I managed to move to a new phone:
+Some time ago the encrypted backup was removed due to some problems (see [#1705](https://github.com/WhisperSystems/Signal-Android/issues/1705) for reference). But there are many people who need to backup their messages as they migrate to a new phone for example. Here's how I managed to move to a new phone:
 
 1. Download [Helium](https://play.google.com/store/apps/details?id=com.koushikdutta.backup&hl=de) from the playstore 
 2. Install it and start it (without root permissions)
