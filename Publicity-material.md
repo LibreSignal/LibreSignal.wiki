@@ -11,6 +11,9 @@ If you find a good article in your language, please add it!
 * [NPR Interview with Moxie Marlinspike and Nico Sell (Wickr)](http://www.npr.org/blogs/money/2014/09/12/347179145/episode-568-snoops-hackers-and-tin-foil-hats)
 
 # Spanish
+* [La Vanguardia: La app de mensajería segura Signal llega a Android](http://www.lavanguardia.com/tecnologia/moviles-dispositivos/aplicaciones/20151105/54438614701/signal-android.html)
+* [Xataka Android: Signal, la app de mensajería apadrinada por el propio Snowden, ya disponible en Android](http://www.xatakandroid.com/comunicacion-y-mensajeria/signal-llega-a-android-asi-es-la-aplicacion-de-mensajeria-segura-apadrinada-por-snowden)
+* [Cinco Días: Ni WhatsApp ni Telegram, Signal es la aplicación de mensajería más segura para Android](http://cincodias.com/cincodias/2015/11/03/lifestyle/1446569651_651084.html)
 
 # French
 
