@@ -7,6 +7,7 @@ _see also [General Questions](http://support.whispersystems.org/hc/en-us/categor
 
 Community contributed material:
 
+* [[Welcome to the Signal Community]]
 * [[Publicity material]]
 * [[How to build Signal from the sources]] - for newbies and experts
 * [[Translation workflow]] - how message keys and translations are handled
