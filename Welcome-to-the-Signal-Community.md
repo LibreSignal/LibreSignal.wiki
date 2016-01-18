@@ -36,7 +36,7 @@ The Open Whisper Systems team is very small (you can see this on [their website]
 
 * **No one wants to add my feature**:
 
-  We are very strict with ourselves here as to what features we decide to ultimately implement in Signal, particularly as the development time that we have available is very limited. We want to make decisions that will ultimately result in the best path forward for Signal, encouraging user adoption, and reducing user confusion. If the community ultimately decides that we shouldn't implement a feature right now, again it's not because we don't care, but probably because it's just what we should be focussing on right now. Please don't be discouraged from submitting future feature requests.
+  We are very strict with ourselves here as to what features we decide to ultimately implement in Signal, particularly as the development time that we have available is very limited. We want to make decisions that will ultimately result in the best path forward for Signal, encouraging user adoption, and reducing user confusion. If the community ultimately decides that we shouldn't implement a feature right now, again it's not because we don't care, but probably because it's just not what we should be focussing on right now. Please don't be discouraged from submitting future feature requests.
 
 # Development Ideology
 
