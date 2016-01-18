@@ -18,7 +18,7 @@ Together, the Open Whisper Systems / Signal community is working to advance the 
 
 This community is full of brilliant people with brilliant minds, we're all working towards a common goal, a goal that is very close to our hearts. Popularity of Signal and community participation has only been growing as word spreads and people realise what it is we're achieving here... and that is greatly exciting!
 
-...however... because of this, because of how important this project is getting for people, emotions can occasionally get quite high within the community, and discussions can become heated.
+...however... because of this, because of how important this project is getting for people, emotions can occasionally run quite high within the community, and discussions can become heated.
 
 While participating in the community, we ask that you try as much as possible to take a calm and measured approach, and try and refrain from feeling frustrated... that's not what any of us want. We need you, we need our community members to support one another on this journey we are sharing. So if you begin to feel angry, agitated or frustrated about something, please try and take the following into account...
 
