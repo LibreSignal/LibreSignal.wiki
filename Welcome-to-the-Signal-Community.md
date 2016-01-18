@@ -92,7 +92,9 @@ TODO
 
 ## Spreading the Word
 
-TODO
+We need as many people as possible shouting from the rooftops about how awesome Signal is, and how everyone should use it. Encourage your friends, family and neighbour's pet rabbit to install Signal! 
+
+Also, some community members have been working on [promotional artwork](https://github.com/samlanning/art) that they'd love for you to get involved in. Or just printing out some posters and handing them out / displaying them locally would be awesome!
 
 # Online Spaces
 
