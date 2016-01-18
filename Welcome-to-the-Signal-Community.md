@@ -1,6 +1,6 @@
 # DRAFT
 
-**Note: This wiki page is currently under construction... and there are parts that need to yet be written**
+**Note: This wiki page is currently under construction... and there are parts that still need to be written**
 
 Signal is a messaging app that runs on [iOS](/WhisperSystems/Signal-iOS), [Android](/WhisperSystems/Signal-Android) and [The Desktop](/WhisperSystems/Signal-Desktop), and you can get involved in shaping its future!
 
