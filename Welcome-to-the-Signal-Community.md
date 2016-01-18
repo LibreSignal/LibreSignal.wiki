@@ -40,7 +40,6 @@ The Open Whisper Systems team is very small (you can see this on [their website]
 
 # Development Ideology
 
-
 Truths which we believe to be self-evident:
 
 1. **The answer is not more options.**  If you feel compelled to add a preference that's exposed to the user, it's very possible you've made a wrong turn somewhere.
@@ -56,7 +55,11 @@ There are many ways in which to get involved, both online and offline. For a lis
 
 ## Providing Translations
 
-TODO
+Please don't provide any translations as Pull Requests, all our translations are submitted and reviewed at Transifex, and anyone can contribute translations.
+
+* [Translations for Android](https://www.transifex.com/projects/p/signal-android/)
+* [Translations for iOS](https://www.transifex.com/open-whisper-systems/signal-ios/)
+* [Translations for Desktop](https://www.transifex.com/projects/p/signal-desktop/)
 
 ## Reporting Bugs
 
