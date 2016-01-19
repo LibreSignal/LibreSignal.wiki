@@ -6,7 +6,7 @@ Signal is a messaging app that runs on [iOS](/WhisperSystems/Signal-iOS), [Andro
 
 Signal is maintained and run by [Open Whisper Systems](https://whispersystems.org/), a small team of dedicated grant-funded developers, along with a large community of volunteer Open Source contributors that surround the project. All of the source code and files for this project are publically hosted on this website (GitHub), and anyone can get involved and contribute.
 
-You don't have to be a developer to become a valuable part of our community, there are many other ways in which you can help, for example submitting bug reports or feature requests, providing translations, participating in the online conversations, or just spreading the word and getting friends and family to use Signal. Details of how to do all of these can be found under [How to Get Involved](#how-to-get-involved) below.
+You don't have to be a developer to become a valuable part of our community, there are many other ways in which you can help, for example submitting bug reports or feature requests, providing translations, participating in the online conversations, or just spreading the word and getting friends and family to use Signal. Details on how to do all of these can be found under [How to Get Involved](#how-to-get-involved) below.
 
 If you are just looking for support, please visit our [dedicated support website](http://support.whispersystems.org/) or email <support@whispersystems.org>.
 
