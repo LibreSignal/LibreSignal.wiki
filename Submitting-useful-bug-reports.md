@@ -3,7 +3,7 @@ First, thank you many times over for taking the time to file a bug. For the repo
 
 > Whenever a commercial about food comes on the television in the other room, my push messages jiggle in the conversation list for a couple seconds.
 > 
-> Device info: Nexus 4, stock android 4.4.2, TextSecure 2.0.8
+> Device info: Nexus 4, stock android 5.1.1, Signal 3.9.1
 >
 > App state: Push registered, incoming SMS disabled, outgoing SMS fully disabled
 >
@@ -13,7 +13,7 @@ First, thank you many times over for taking the time to file a bug. For the repo
 #### Device and app information
 * What's your device?
 * What Android version is it running?
-* What version of TextSecure do you have?
+* What version of Signal do you have?
 
 #### App state
 * Are you push registered?
@@ -38,7 +38,11 @@ First, thank you many times over for taking the time to file a bug. For the repo
     ```bash
     adb shell screenrecord /sdcard/screenrecord.mp4
     ```
-    then pull it from the device. If you have ffmpeg and imagemagick, you can quickly convert to gif with:
+    then pull it from the device.
+
+* **Animated gif**
+
+ If you have ffmpeg and imagemagick, you can quickly convert to gif with:
 
     ```bash
     ffmpeg -i screenrecord.mp4 -r 10 screenrecord%05d.png
