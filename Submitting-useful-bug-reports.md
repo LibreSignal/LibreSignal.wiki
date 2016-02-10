@@ -42,7 +42,7 @@ Debug log is like a history which tells what Signal was doing while it was runni
 1. Copy the link and paste it to your issue report
 
 #### Debug log privacy
-Debug logs captured within Signal are stripped from personal information. However please note that the last two digits of your and your contacts phone numbers may be visible in the logs. E.g. `+1 555 3455` will show as `+******55` in the log. This is to help differentiating the contacts when analysing a log.
+Debug logs captured within Signal are stripped from personal information. However please note that the last two digits of your and your contacts phone numbers may be visible in the logs. E.g. `+1 555 3455` will show as `+******55` in the log. This is to help differentiate the contacts when analysing a log.
 
 ### Add a screenshot
 Sometimes a picture is worth a thousand lines of debug logs (this doesn't mean that you shouldn't add a debug log too :). If the problem is visual and difficult to describe a screenshot can come a long way. Different Android vendors have different ways of taking screenshots. Please check how to do it on your specific device. Usually it's a combination of pressing the volume buttons and power button at the same time.
@@ -60,7 +60,16 @@ Please note that by default Signal disables taking screenshots. To enable them g
 * What are the relevant preferences that you have set that may be related to the issue?
 * If this is a bug involving a second party, what's their device/app info and app state?
 
+### Finished!
+Congratulations! You are done. You have achieved the badge: **Creator of Glorious Bug Reports!**:sparkles:
+
+Now you can submit your report. Thanks for your help!
+
+***
+
 ### Advanced capturing
+
+Here are some advanced ways to get more information from your device.
 
 ##### Debug logs with adb
 
