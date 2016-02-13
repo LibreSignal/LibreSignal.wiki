@@ -110,6 +110,6 @@ rm screenrecord*.png
 mkdir tmpScreens
 cd tmpScreens
 # perform as many screenshots as you need to string together the animated gif:
-RIGHTNOW=$(date +%F-%H-%M-%S-%N) bash -c 'adb shell screencap -p | perl -pe "s/\x0D\x0A/\x0A/g" > adb-screenshot-$RIGHTNOW.png'
-convert -delay 70 -loop 0 *.png anim.gif
+adb shell screencap -p | perl -pe "s/\x0D\x0A/\x0A/g" > adb-screenshot-`date +%s`.png
+convert -delay 70 -loop 0 adb-screenshot-*.png anim.gif
 ```
