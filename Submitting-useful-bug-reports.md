@@ -2,8 +2,15 @@ First, thank you many times over for taking the time to file a bug. For the repo
 
 # TL;DR example issue
 
-> **Title: Signal messages jiggle in conversation list**
+> _**Title: Signal messages jiggle in conversation list**_
 > ***
+> I have:
+> - [x] searched open and closed issues for duplicates
+> - [x] read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports
+>
+>
+> **Bug description**
+>
 > Everytime there's a food commercial my messages start jiggling.
 >
 > **Steps to reproduce:**
@@ -12,15 +19,25 @@ First, thank you many times over for taking the time to file a bug. For the repo
 > 1. A commercial about food comes on the television in the other room
 > 1. My Signal messages jiggle in the conversation list for a couple seconds
 >
-> **Screenshot:**
+> **Screenshots:**
 >
 >  ![signal jiggle](https://cloud.githubusercontent.com/assets/174176/12954498/91ede1ce-d027-11e5-82ab-f8044d5b57a3.jpg)
 >
-> **Device info:** Nexus 4, stock Android 5.1.1, Signal 3.9.1
+> **Device info:**
 >
-> **App state:** Signal messages and calls registered, SMS disabled
+> _Model:_ LG Nexus 4
 >
-> **Debug log:** https://gist.github.com/anonymous/j166l3m3554635
+> _Android version:_ stock Android 5.1.1
+>
+> _Signal version:_ 3.12.0
+>
+> **App state:**
+>
+> Signal messages and calls registered, SMS disabled, passphrase enabled
+>
+> **Link to debug log:**
+>
+> https://gist.github.com/anonymous/j166l3m3554635
 
 # Characteristics
 ### Come up with a concise and descriptive title
@@ -30,15 +47,12 @@ A good title sums the issue in a few words and makes it easily searchable. There
 To fix an issue the developers need to see the bug themselves. Try to find the exact conditions and steps that make the bug happen and then write them down on your issue report. Following your steps the developers can hopefully recreate the bug on their own device and fix it.
 
 ### Capture a debug log
-Debug log is like a history which tells what Signal was doing while it was running. If you capture a debug log immediately after the bug has happened the developers can use the log to see exactly what was going on in your installation of Signal. Even in the case where you know the exact steps that cause the bug it doesn't guarantee that the same steps cause the bug on the developer's device. Thus it is always helpful to add a debug log to your issue report.
+Debug log is like a history which tells what Signal was doing while it was running. If you capture a debug log **immediately** after the bug has happened the developers can use the log to see exactly what was going on in your installation of Signal. Even in the case where you know the exact steps that cause the bug it doesn't guarantee that the same steps cause the bug on the developer's device. Thus it is always helpful to add a debug log to your issue report.
 
 #### How to capture debug log
-1. Go to Signal's **Settings**
-1. Go to **Advanced**
-1. Tap **Submit debug log**
-1. Now you will see the debug log (and you may edit it if you wish)
+1. Immediately after the bug has happened go to Signal's _**Settings -> Advanced -> Submit debug log**_
 1. Tap **Submit** to send the debug log to GitHub as an anonymous public log
-1. You will see a pop-up window with the link to your debug log
+1. You will see a pop-up dialog with the link to your debug log
 1. Copy the link and paste it to your issue report
 
 #### Debug log privacy
@@ -56,8 +70,12 @@ Please note that by default Signal disables taking screenshots. To enable them g
 * What version of Signal do you have?
 
 ### App state
-* Are you registered for Signal messages and calls or do you use Signal just for plain text SMS/MMS?
-* What are the relevant preferences that you have set that may be related to the issue?
+* What are the relevant preferences that you have set that may be related to the issue? Some examples:
+ * Signal messages and calls registered
+ * MMS settings
+ * Passphrase
+ * Theme
+ * Message trimming
 * If this is a bug involving a second party, what's their device/app info and app state?
 
 ### Finished!
