@@ -7,7 +7,7 @@ Great! You don't have to apply for it. It's opt-in by default!
 ##### Don't want BTC? Just in for the glory?
 Cool! Just add the word `FREEBIE` somewhere in your **git commit message.** (Note that git commit message is not the same as GitHub's Pull Request description).
 
-## Getting paid for your contributions
+# Getting paid for your contributions
 On top of the glory, fame and good vibes that you get from contributing to open source projects, Open Whisper Systems repositories reward contributors also with Bitcoins. In practice this means the following:
 
 1. You code
@@ -16,6 +16,16 @@ On top of the glory, fame and good vibes that you get from contributing to open 
 1. You receive a BitHub reward
 
 You don't need to put your Bitcoin address to your commits. The rewards are handled by Coinbase. You will get an email from them to **your git commit email address**. The email contains all the necessary details on how to claim your Bitcoins.
+
+Let's see an example. Here's a merged commit:
+```
+commit 91ab895dcc7f0b3f1058a909192730f7a69359f9
+Author: Aristotle <primе@mov.еr>
+Date:   Thu May 7 05:47:01 -352 +0200
+
+    Move characters back and forth
+```
+In this case the BitHub reward would be sent to the address `primе@mov.еr`
 
 Because the reward is handled by email please make sure that you have a working email address in your git settings (try `git config user.email` to see your current address).
 If a BitHub reward email has already been sent to you and you didn't have a working email address in that specific commit, then consider the reward gone for good :crying_cat_face: :money_with_wings:
