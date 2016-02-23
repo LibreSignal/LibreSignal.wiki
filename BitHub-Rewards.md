@@ -18,7 +18,7 @@ On top of the glory, fame and good vibes that you get from contributing to open 
 You don't need to put your Bitcoin address to your commits. The rewards are handled by Coinbase. You will get an email from them to **your git commit email address**. The email contains all the necessary details on how to claim your Bitcoins.
 
 Because the reward is handled by email please make sure that you have a working email address in your git settings (try `git config user.email` to see your current address).
-If a BitHub reward email has already been sent to you and you didn't have a working email address in that specific commit, then consider the reward gone for good :crying_cat_face:
+If a BitHub reward email has already been sent to you and you didn't have a working email address in that specific commit, then consider the reward gone for good :crying_cat_face: :money_with_wings:
 
 # How do I know if my contribution is eligible for the BitHub reward?
 If you have submitted a pull request you already are eligible. BitHub rewards are opt-in by default. You don't have to ask or apply for them. Just make a contribution, open a pull request and when it has been merged you will receive it automatically to your git commit email address.
@@ -66,7 +66,7 @@ Thanks! You can do so by clicking this magnificent banner:
 # All this is great! Are all kinds of commits really rewarded?
 **(Note! This is not the official stance of Open Whisper Systems)**
 
-Yes, but please consider if it's polite ask for a reward for fixing a simple typo, updating docs or doing something similarly trivial. The whole community donates to the BitHub reward pot and perhaps the people who donated didn't envision that someone would be rewarded with fixing typos.
+Yes, but please consider if it's polite to ask for a reward for fixing a simple typo, updating docs or doing something similarly trivial. The whole community donates to the BitHub reward pot and perhaps the people who donated didn't envision that someone would be rewarded with fixing typos.
 
 On the other hand please don't belittle your work. You don't have to shed blood, sweat and tears for your contribution to get rewarded, so don't feel bad about opting for a reward. Even a single line change can be a result of lots of trial and error and thus valuable. Minimal changes don't always denote triviality.
 
