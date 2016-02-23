@@ -76,7 +76,7 @@ Thanks! You can do so by clicking this magnificent banner:
 # All this is great! Are all kinds of commits really rewarded?
 **(Note! This is not the official stance of Open Whisper Systems)**
 
-Yes, but please consider if it's polite to ask for a reward for fixing a simple typo, updating docs or doing something similarly trivial. The whole community donates to the BitHub reward pot and perhaps the people who donated didn't envision that someone would be rewarded with fixing typos.
+Yes, but please consider if it's polite to ask for a reward for fixing a simple typo, updating docs or doing something similarly trivial. The whole community donates to the BitHub reward pot and perhaps the people who donated didn't envision that someone would be rewarded for fixing typos.
 
 On the other hand please don't belittle your work. You don't have to shed blood, sweat and tears for your contribution to get rewarded, so don't feel bad about opting for a reward. Even a single line change can be a result of lots of trial and error and thus valuable. Minimal changes don't always denote triviality.
 
