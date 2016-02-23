@@ -7,7 +7,7 @@ Great! You don't have to apply for it. It's opt-in by default!
 ##### Don't want BTC? Just in for the glory?
 Cool! Just add the word `FREEBIE` somewhere in your **git commit message.** (Note that git commit message is not the same as GitHub's Pull Request description).
 
-# Getting paid for your contributions
+## Getting paid for your contributions
 On top of the glory, fame and good vibes that you get from contributing to open source projects, Open Whisper Systems repositories reward contributors also with Bitcoins. In practice this means the following:
 
 1. You code
@@ -30,10 +30,10 @@ In this case the BitHub reward would be sent to the address `primе@mov.еr`
 Because the reward is handled by email please make sure that you have a working email address in your git settings (try `git config user.email` to see your current address).
 If a BitHub reward email has already been sent to you and you didn't have a working email address in that specific commit, then consider the reward gone for good :crying_cat_face: :money_with_wings:
 
-# How do I know if my contribution is eligible for the BitHub reward?
+## How do I know if my contribution is eligible for the BitHub reward?
 If you have submitted a pull request you already are eligible. BitHub rewards are opt-in by default. You don't have to ask or apply for them. Just make a contribution, open a pull request and when it has been merged you will receive it automatically to your git commit email address.
 
-# I want to help for free!
+## I want to help for free!
 Awww... sweet! You can opt-out of the BitHub reward by adding the word `FREEBIE` in your git commit message. Usually people add it to the last line as `// FREEBIE`. Please note that the git commit message is different from GitHub's Pull Request description. You don't have to write anything about the reward to the PR description. Even though the PR description has a ready made checklist that also includes a reminder for the BitHub reward, it's just a reminder for you that you have acknowledged the reward system. The BitHub bot only looks for the merged commit message for the magic word `FREEBIE`.
 
 Here's an example of what a free contribution commit message might look like:
@@ -46,7 +46,7 @@ Closes #3131
 // FREEBIE
 ```
 
-# Automatically add `FREEBIE` to all commit messages
+## Automatically add `FREEBIE` to all commit messages
 If you are bored of writing `FREEBIE` every time you commit, or if you just constantly forget to add it, you can create a template git commit message for the Open Whisper System projects.
 
 For example create a file in your home directory `~/.git_commit_template_ows_repos.txt` with the content:
@@ -62,18 +62,18 @@ git config commit.template ~/.git_commit_template_ows_repos.txt
 
 Now all your commit messages will have `// FREEBIE` automatically.
 
-# How much is the reward?
+## How much is the reward?
 It depends on the size of the pot.
 The current reward for a contribution is:
 
 ![Current BitHub Price](https://bithub.herokuapp.com/v1/status/payment/commit/)
 
-# I want to donate to the BitHub pot!
+## I want to donate to the BitHub pot!
 Thanks! You can do so by clicking this magnificent banner:
 
 [![Donate](https://cloud.githubusercontent.com/assets/3121306/11278543/d46e03d0-8eeb-11e5-9691-0da1bf643192.png)](https://www.coinbase.com/checkouts/51dac699e660a4d773216b5ad94d6a0b)
 
-# All this is great! Are all kinds of commits really rewarded?
+## All this is great! Are all kinds of commits really rewarded?
 **(Note! This is not the official stance of Open Whisper Systems)**
 
 Yes, but please consider if it's polite to ask for a reward for fixing a simple typo, updating docs or doing something similarly trivial. The whole community donates to the BitHub reward pot and perhaps the people who donated didn't envision that someone would be rewarded for fixing typos.
@@ -82,5 +82,5 @@ On the other hand please don't belittle your work. You don't have to shed blood,
 
 ----------
 
-# References:
+## References:
 1) Original announcement for BitHub: https://whispersystems.org/blog/bithub/
