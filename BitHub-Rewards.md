@@ -17,8 +17,8 @@ _Quoting the [BitHub repository](https://github.com/WhisperSystems/BitHub)_
 ## Getting paid for your contributions
 On top of the glory, fame and good vibes that you get from contributing to open source projects, Open Whisper Systems repositories reward contributors also with Bitcoins. In practice this means the following:
 
-1. You code
 1. You make sure you have a valid email address as your [`user.email`](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup#Your-Identity) setting in Git
+1. You code
 1. You submit a pull request
 1. Your contribution gets merged
 1. You receive a BitHub reward to your email
