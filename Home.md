@@ -1,7 +1,6 @@
 _see also [General Questions](http://support.whispersystems.org/hc/en-us/categories/201644327-General) in our [Support Center](http://support.whispersystems.org/)._
 
 * [[Using Signal]]
-* [[ProtocolV2]]
 * [[Code Style Guidelines]]
 * [[Submitting useful bug reports]]
 
