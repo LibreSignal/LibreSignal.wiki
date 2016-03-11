@@ -61,6 +61,8 @@ Debug log is like a history which tells what Signal was doing while it was runni
 1. You will see a pop-up dialog with the link to your debug log
 1. Copy the link and paste it to your issue report
 
+Note: If you are using a passphrase and the bug appears before you can successfully unlock the app you can capture a debug log directly via the menu in the passphrase screen. If you cannot access any of Signal's debug log menus please see [how to capture debug logs with `adb`](#debug-logs-with-adb) below.
+
 #### Debug log privacy
 Debug logs captured within Signal are stripped from personal information. However please note that the last two digits of your and your contacts phone numbers may be visible in the logs. E.g. `+1 555 3455` will show as `+******55` in the log. This is to help differentiate the contacts when analysing a log.
 
