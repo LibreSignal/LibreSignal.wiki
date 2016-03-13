@@ -33,16 +33,18 @@ Date:   Thu May 7 05:47:01 -352 +0200
 
     Move characters back and forth
 ```
-In this case the BitHub reward would be sent to the address `primе@mov.еr`
+In this case, the BitHub reward would be sent to the address `primе@mov.еr`
 
-Because the reward is handled via email please make sure that you have a working email address in your Git settings (try `git config user.email` to see your current address).
+Because the reward is handled via email, please make sure that you have a working email address in your Git settings (try `git config user.email` to see your current address).
 If a BitHub reward email has already been sent to you and you didn't have a working email address in that specific commit, then consider the reward gone for good :crying_cat_face: :money_with_wings:
 
 ## How do I know if my contribution is eligible for the BitHub reward?
-If you have submitted a pull request you already are eligible. BitHub rewards are opt-in by default. You don't have to ask or apply for them. Just make a contribution, open a pull request and when it has been merged you will receive it automatically to your Git commit email address.
+If you have submitted a pull request, you already are eligible. BitHub rewards are opt-in by default. You don't have to ask or apply for them. Just make a contribution, open a pull request and when it has been merged you will receive it automatically to your Git commit email address.
 
 ## I want to help for free!
-Awww... sweet! You can opt-out of the BitHub reward by adding the word `FREEBIE` in your Git commit message. Usually people add it to the last line as `// FREEBIE`. Please note that the Git commit message is different from GitHub's pull request description. You don't have to write anything about the reward to the PR description. The PR description does have a template checklist which will remind you of the BitHub reward, but it's just to remind you to make the choice of opting in or out. In the end the BitHub bot only looks for the merged commit message for the magic word `FREEBIE` – nothing else matters.
+Awww... sweet! You can opt-out of the BitHub reward by adding the word `FREEBIE` in your Git commit message. Usually people add it to the last line as `// FREEBIE`.
+
+Please note that the Git commit message is different from GitHub's pull request description. You don't have to write anything about the reward to the PR description. The PR description does have a template checklist which will remind you of the BitHub reward, but it's just to remind you to make the choice of opting in or out. In the end, the BitHub bot only looks for the merged commit message for the magic word `FREEBIE` – nothing else matters.
 
 Here's an example of what a free contribution commit message might look like:
 ```
@@ -57,7 +59,7 @@ Closes #3131
 ### Automatically add `FREEBIE` to all commit messages
 Are you bored of writing `FREEBIE` every time you commit? Do you constantly forget to add it at the bottom of your commit messages? Don't worry, you can automate it by creating a template Git commit message for the Open Whisper System projects.
 
-For example create a file in your home directory `~/.git_commit_template_ows_repos.txt` with the content:
+For example, create a file in your home directory `~/.git_commit_template_ows_repos.txt` with the content:
 ```
 // FREEBIE
 ```
@@ -84,7 +86,7 @@ Thanks! You can do so by clicking this magnificent banner:
 ## All this is great! Are all kinds of commits really rewarded?
 **(Note! This is not the official stance of Open Whisper Systems)**
 
-Yes, but please consider if it's polite to ask for a reward for fixing a simple typo, updating docs or doing something similarly trivial. The whole community donates to the BitHub reward pot and perhaps the people who donated didn't envision that someone would be rewarded for fixing typos.
+Yes, but please consider if it's polite to ask for a reward for fixing a simple typo, updating docs or doing something similarly trivial. The whole community donates to the BitHub reward pot, and perhaps the people who donated didn't envision that someone would be rewarded for fixing typos.
 
 On the other hand please don't belittle your work. You don't have to shed blood, sweat and tears for your contribution to get rewarded, so don't feel bad about opting for a reward. Even a single line change can be a result of lots of trial and error and thus valuable. Minimal changes don't always denote triviality.
 
