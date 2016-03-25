@@ -2,49 +2,53 @@ First, thank you many times over for taking the time to file a bug. For the repo
 
 # TL;DR example issue
 
-> _**Title: Signal messages jiggle in conversation list**_
-> ***
+>  _Title:_ | Signal messages jiggle in conversation list
+> ----------|--------------------------------------------
+>
 > I have:
 > - [x] searched open and closed issues for duplicates
 > - [x] read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports
+> 
+> - - - - - - - - - -
 >
->
-> **Bug description**
+> #### Bug description
 >
 > Everytime there's a food commercial my messages start jiggling.
 >
-> **Steps to reproduce:**
+> #### Steps to reproduce
 >
-> 1. Open the main conversation list
-> 1. A commercial about food comes on the television in the other room
-> 1. My Signal messages jiggle in the conversation list for a couple seconds
+> - Open Signal
+> - Go to the main conversation list
+> - A commercial about food comes on the television in the other room
 >
-> **Screenshots:**
+> **Actual result:** Signal messages start to jiggle in the conversation list for a couple seconds
+>
+> **Expected result:** Nothing should happen. Messages should just stay as they are.
+>
+> #### Screenshots
 >
 >  ![signal jiggle](https://cloud.githubusercontent.com/assets/174176/12954498/91ede1ce-d027-11e5-82ab-f8044d5b57a3.jpg)
 >
-> **Device info:**
+> #### Device info
 >
-> _Model:_ LG Nexus 4
+> **Device:** LG Nexus 4
 >
-> _Android version:_ stock Android 5.1.1
+> **Android version:** stock Android 5.1.1
 >
-> _Signal version:_ 3.12.0
+> **Signal version:** 3.15.0
 >
-> **App state:**
+> #### App state
 >
 > Signal messages and calls registered, SMS disabled, passphrase enabled
 >
-> **Link to debug log:**
+> #### Link to debug log
 >
 > https://gist.github.com/anonymous/j166l3m3554635
 
 # Characteristics
 
 ### Search, search, search
-Before submitting a new issue please search if someone has already opened an issue about the same topic. Don't forget to search for both open and closed issues as GitHub only searches for open issues by default.
-
-If the issue you are searching for is very general and the search keywords are very common it's possible to get too many results. For example if you would like to find an issue about searching strings within your conversations, you could try a search with these keywords `is:issue message search`. That returns close to a hundred issues which is way too many. To narrow down your search you could refine it by looking only into the titles like this `is:issue in:title message search`. For more information about search parameters have a look at GitHub's [Searching issues](https://help.github.com/articles/searching-issues/) guide. One thing to be noted though is that GitHub's search is far from perfect. Even if you know all the parameters it has some big draw backs, e.g. it does not recognize that `message` and `messages` are basically the same thing.
+Before submitting a new issue please search if someone has already opened an issue about the same topic. Don't forget to search for both open and closed issues as GitHub only searches for open issues by default. (You may also wish to check out GitHub's [help article about search](https://help.github.com/articles/searching-issues/) to get more accurate results.)
 
 ### Come up with a concise and descriptive title
 A good title sums the issue in a few words and makes it easily searchable. There's no need to use tags such as _"[Feature]"_ in the titles. Speaking of search: did you try searching duplicate issues by using your title as search keywords?
@@ -91,7 +95,7 @@ Congratulations! You are done. You have achieved the badge: **Creator of Gloriou
 
 Now you can submit your report. Thanks for your help!
 
-***
+- - - - - - - - - -
 
 ### Advanced capturing
 
