@@ -1,5 +1,21 @@
 # Reproducible Builds
 
+## TL;DR
+You can just use these [instructions](https://whispersystems.org/blog/reproducible-android/) from the official announcement at Open Whisper System's blog:
+```
+# Clone the Signal Android source repository
+$ git clone https://github.com/WhisperSystems/Signal-Android.git && cd Signal-Android
+
+# Check out the release tag for the version you'd like to compare
+$ git checkout v[the version number]
+
+# Build using the Docker environment
+$ docker run --rm -v $(pwd):/project -w /project whispersystems/signal-android:0.2 ./gradlew clean assembleRelease
+
+# Verify the APKs
+$ apkdiff/apkdiff.py build/output/apks/project-release-unsigned.apk path/to/SignalFromPlay.apk
+```
+
 ## Introduction
 
 Since version 3.15.0 Signal for Android has supported reproducible builds. This is achieved by replicating the build environment as a Docker container. You'll need to build and run the container, compile Signal inside the container and then compare the resulted APK to the APK that is distributed in the Google Play Store.
@@ -121,3 +137,6 @@ APKs match!
 If you get `APKs match!`, you have successfully created a matching build. Congratulations! :sparkles:
 
 If you get `APKs don't match!`, you did something wrong in the previous steps. Carefully go through them once more and compare again. If they still don't match, it's possible that the Dockerfile is out of date. Check it and build a new container if necessary. If you still can't get a match, you are probably in a dream. Wake up and try again. If you get yet another fail, this guide might be outdated. Ask if other people are experiencing the same issue (they probably are and there's some trivial explanation why it's not working).
+
+## Troubleshooting
+If you cannot get things to work, please do not open an issue at the tracker or comment on an existing issue. Instead, ask for help at https://whispersystems.discoursehosting.net/c/development
