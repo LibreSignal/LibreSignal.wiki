@@ -22,7 +22,7 @@ Since version 3.15.0 Signal for Android has supported reproducible builds. This 
 
 The command line parts in this guide are written for Linux in mind but with little modifications you can adapt them to OS X and Windows. In the following sections we will use `3.15.2` as an example Signal version. You'll just need to replace all occurrences of `3.15.2` with the version number you are about to verify.
 
-## Getting Google Play Store APK
+## Getting the Google Play Store version of Signal APK
 
 First make sure that the Signal version you want to verify is installed on your Android device. You'll need `adb` for this part.
 
@@ -31,7 +31,7 @@ Plug your device to your computer and run:
 user@host:$ adb shell pm path org.thoughtcrime.securesms
 package:/data/app/org.thoughtcrime.securesms-1/base.apk
 ```
-The output will tell you where the Signal APK is located in your device.
+The output will tell you where the Signal APK is located in your device. (In this example the path is `/data/app/org.thoughtcrime.securesms-1/base.apk`)
 
 Now using this information, pull the APK from your device to your computer's home directory:
 ```
@@ -54,7 +54,7 @@ In the following sections we will assume that your Docker installation works wit
 
 First you will need the Dockerfile for Signal Android. It comes bundled with Signal's source code. The Dockerfile contains instructions on how to automatically build a container for Signal. You just need to run it and it builds itself.
 
-In this guide we will grab the Signal source as a zip file from https://github.com/WhisperSystems/Signal-Android/releases and use the Dockerfile from there. (This same source directory will also be used later in this guide.)
+To keep things simple, we will grab Signal's source as a zip file from https://github.com/WhisperSystems/Signal-Android/releases, unzip it to your home folder (`~`) and use the Dockerfile from the source directory.
 
 ```
 user@host:$ cd ~
@@ -64,11 +64,10 @@ user@host:$ unzip v3.15.2.zip
 
 #### Building the container
 
-Create an empty directory and copy the Dockerfile there:
+In your home folder (`~`), create an a new directory called `signal-build-context`and copy the Dockerfile there:
 ```
-user@host:$ cd ~
-user@host:$ mkdir signal-build-context
-user@host:$ cd signal-build-context
+user@host:$ mkdir ~/signal-build-context
+user@host:$ cd ~/signal-build-context
 user@host:$ cp ~/Signal-Android-3.15.2/Dockerfile .
 ```
 
@@ -121,22 +120,46 @@ This will take a few minutes :sleeping:
 
 #### Checking if the APKs match
 
-After the build has completed successfully, we can now compare if the APKs match. You can do this either inside the Signal container or in your host OS. Note that copying files from your host system to a Docker container only works with Docker versions >=1.8. However the other direction works with older versions too, so we will use this way in this guide.
+After the build has completed successfully we can compare if the APKs match. You can do this either inside the Signal container or in your host OS. In this guide we will do the comparison inside the container because the comparison tool requires Python and your host OS might not have it installed.
 
-While keeping your Signal container running, open a terminal in your host system and run:
+For the comparison we need of course the Google Play Store version of Signal APK which you copied to your home directory in the beginning of this guide. So while keeping your Signal container running, open a terminal in your host system and run:
 ```
-user@host:$ docker cp signal:/root/Signal-Android/build/outputs/apk/Signal-Android-release-unsigned.apk ~
+user@host:$ docker cp ~/Signal-3.15.2-from-Google-Play.apk signal:/root/
 ```
+(Note that copying files from your host system to a Docker container only works with Docker versions >=1.8. If you are running an older version of Docker, you have to do it the other way around.)
 
-Finally, using the `apkdiff.py` tool (comes with the Signal source you downloaded in the beginning) compare the two APKs. Remember that in the beginning you copied the Google Play Store APK from your device to your home directory. And just now you compiled an APK from the GitHub source and copied that package to your home directory:
+Finally, using the `apkdiff.py` tool compare the two APKs:
 ```
-user@host:$ ~/Signal-Android-3.15.2/apkdiff/apkdiff.py ~/Signal-3.15.2-from-Google-Play.apk ~/Signal-Android-release-unsigned.apk
+root@container:# ~/Signal-Android-3.15.2/apkdiff/apkdiff.py ~/Signal-3.15.2-from-Google-Play.apk ~/Signal-Android-3.15.2/build/outputs/apk/Signal-Android-release-unsigned.apk
 APKs match!
 ```
 
-If you get `APKs match!`, you have successfully created a matching build. Congratulations! :sparkles:
+If you get `APKs match!`, you have successfully verified that the Google Play release matches with your own self-built version of Signal. Congratulations! :sparkles:
 
-If you get `APKs don't match!`, you did something wrong in the previous steps. Carefully go through them once more and compare again. If they still don't match, it's possible that the Dockerfile is out of date. Check it and build a new container if necessary. If you still can't get a match, you are probably in a dream. Wake up and try again. If you get yet another fail, this guide might be outdated. Ask if other people are experiencing the same issue (they probably are and there's some trivial explanation why it's not working).
+If you get `APKs don't match!`, you did something wrong in the previous steps.
+
+##### Possible errors
+- you built the container with an older version of Dockerfile
+- you didn't checkout to the correct version tag with Git before compiling
+- this guide is outdated
+- you are in a dream
+
+## Comparing next time
+
+You don't need to build the container every time you want to verify a new APK. You can reuse the old container provided that the build environment (Dockerfile) has not changed.
+
+In short, it looks something like this
+```
+user@host:$ docker start signal
+user@host:$ docker attach signal
+root@container:# cd ~/Signal-Android
+root@container:# git pull origin master
+root@container:# git checkout v3.141.592 # or whatever the new version number is
+root@container:# ./gradlew clean assembleRelease
+```
+
+And then compare with `apkdiff.py` as you did previously.
+
 
 ## Troubleshooting
-If you cannot get things to work, please do not open an issue at the tracker or comment on an existing issue. Instead, ask for help at https://whispersystems.discoursehosting.net/c/development
+If you cannot get things to work, please do not open an issue or comment on an existing issue at GitHub. Instead, ask for help at https://whispersystems.discoursehosting.net/c/development
