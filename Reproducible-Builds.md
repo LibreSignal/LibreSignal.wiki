@@ -33,7 +33,7 @@ package:/data/app/org.thoughtcrime.securesms-1/base.apk
 ```
 The output will tell you where the Signal APK is located in your device. (In this example the path is `/data/app/org.thoughtcrime.securesms-1/base.apk`)
 
-Now using this information, pull the APK from your device to your computer's home directory:
+Now using this information, pull the APK from your device to your computer's home directory (`~`):
 ```
 user@host:$ adb pull /data/app/org.thoughtcrime.securesms-1/base.apk ~/Signal-3.15.2-from-Google-Play.apk
 ```
@@ -50,11 +50,11 @@ In the following sections we will assume that your Docker installation works wit
 
 ## Building a Docker container for Signal
 
-#### Grabbing the Dockerfile
+#### Grabbing the `Dockerfile`
 
-First you will need the Dockerfile for Signal Android. It comes bundled with Signal's source code. The Dockerfile contains instructions on how to automatically build a container for Signal. You just need to run it and it builds itself.
+First you will need the `Dockerfile` for Signal Android. It comes bundled with Signal's source code. The `Dockerfile` contains instructions on how to automatically build a container for Signal. You just need to run it and it builds itself.
 
-To keep things simple, we will grab Signal's source as a zip file from https://github.com/WhisperSystems/Signal-Android/releases, unzip it to your home folder (`~`) and use the Dockerfile from the source directory.
+To keep things simple, we will grab Signal's source as a zip file from https://github.com/WhisperSystems/Signal-Android/releases, unzip it to your home folder (`~`) and use the `Dockerfile` from the source directory.
 
 ```
 user@host:$ cd ~
@@ -64,14 +64,14 @@ user@host:$ unzip v3.15.2.zip
 
 #### Building the container
 
-In your home folder (`~`), create an a new directory called `signal-build-context`and copy the Dockerfile there:
+In your home folder (`~`), create a new directory called `signal-build-context` and copy the `Dockerfile` there:
 ```
 user@host:$ mkdir ~/signal-build-context
 user@host:$ cd ~/signal-build-context
 user@host:$ cp ~/Signal-Android-3.15.2/Dockerfile .
 ```
 
-While still inside the `signal-build-context` directory, build the container image based on the Dockerfile:
+While still inside the `signal-build-context` directory, build the container image based on the `Dockerfile`:
 ```
 user@host:$ docker build --file Dockerfile --tag signal-android .
 ```
@@ -139,14 +139,14 @@ If you get `APKs match!`, you have successfully verified that the Google Play re
 If you get `APKs don't match!`, you did something wrong in the previous steps.
 
 ##### Possible errors
-- you built the container with an older version of Dockerfile
+- you built the container with an older version of `Dockerfile`
 - you didn't checkout to the correct version tag with Git before compiling
 - this guide is outdated
 - you are in a dream
 
 ## Comparing next time
 
-You don't need to build the container every time you want to verify a new APK. You can reuse the old container provided that the build environment (Dockerfile) has not changed.
+You don't need to build the container every time you want to verify a new APK. You can reuse the old container provided that the build environment (`Dockerfile`) has not changed.
 
 In short, it looks something like this
 ```
