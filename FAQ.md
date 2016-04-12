@@ -11,6 +11,7 @@ It is an independent build of [Signal-Android](https://github.com/WhisperSystems
 
 ## How to migrate to LibreSignal and keep all conversations, groups and so on?
 If you whish to migrate from [Signal-Android](https://github.com/WhisperSystems/Signal-Android) to LibreSignal from the Eutopia repository:
+
 	1. Install Oandbackup (You can get it from F-Droid)
 	2. Backup [Signal-Android](https://github.com/WhisperSystems/Signal-Android) with Oandbackup
 	3. Uninstall [Signal-Android](https://github.com/WhisperSystems/Signal-Android)
