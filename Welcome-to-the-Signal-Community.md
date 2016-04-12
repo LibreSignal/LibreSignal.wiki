@@ -1,1 +1,0 @@
-This introduction document has moved to the [Unofficial Open Whisper Systems Community Forum](https://whispersystems.discoursehosting.net/t/welcome-to-the-community/8)
