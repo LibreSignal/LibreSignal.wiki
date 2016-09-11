@@ -9,6 +9,13 @@ You can get it from the Eutopia experimental repository or from the F-Droid arch
 ## What is LibreSignal in the eutopia repository?
 It is an independent build of [Signal-Android](https://github.com/WhisperSystems/Signal-Android). It has been renamed, because of legal threats by Moxie Marlinspike (author of Signal-Android). For more info look at https://fdroid.eutopia.cz
 
+| App ID | Name | Source | Repository |
+| ------ | ---- | ------ | ---------- |
+| org.thoughtcrime.securesms | LibreSignal | WhisperSystems/Signal-Android | eutopia.cz |
+| org.thoughtcrime.redphone | PhoneLibre | WhisperSystems/Redphone | eutopia.cz |
+| org.thoughtcrime.securesms | LibreSignal (WebSocket) | LibreSignal/LibreSignal | eutopia.cz/experimental |
+| org.libresignal | LibreSignal | LibreSignal/LibreSignal | fdroid.org/archive |
+
 ## How to migrate to LibreSignal and keep all conversations, groups and so on?
 If you whish to migrate from [Signal-Android](https://github.com/WhisperSystems/Signal-Android) to LibreSignal from the Eutopia repository:
 
