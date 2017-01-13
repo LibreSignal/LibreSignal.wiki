@@ -18,6 +18,9 @@ Note 2: If you need any help, people in the Conversation [conversations@conferen
 
 Note 3: For voice calls, you can use [Ring](https://ring.cx/).
 
+# Use Signal with the microG GmsCore (FLOSS library that replaces Google Play Services)
+See: https://o9i.de/2015/10/23/howto-gmscore.html
+
 # Migrate to Signal
 How you will do that depends on from where you installed LibreSignal.
 
